@@ -17,7 +17,7 @@ pipeline {
         stage('docker container data') {
             steps {
                 sh """
-                    rsync -av --delete ./ root@192.168.56.131:/var/lib/docker/volumes/apachevol/_data
+                    'rsync -av --delete --exclude=.git --exclude=Jenkinsfile ./ root@192.168.56.131:/var/lib/docker/volumes/apachevol/_data'
                 """
             }
         }
