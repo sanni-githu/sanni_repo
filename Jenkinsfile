@@ -6,7 +6,6 @@ pipeline {
                 git(
                     url: 'https://github.com/sanni-githu/sanni_repo.git',
                     branch: 'main',
-                    credentialsId: 'githubcred'
                 )
             }
         }
