@@ -44,7 +44,7 @@ Build URL: ${env.BUILD_URL}
 
 Your website has been deployed successfully.
 """,
-                to: "sanniverma01997@gmail.com"
+                to: "dp826061@gmail.com"
             )
         }
 
@@ -62,7 +62,7 @@ Build URL: ${env.BUILD_URL}
 
 Please check the Jenkins console output.
 """,
-                to: "sanniverma01997@gmail.com"
+                to: "dp826061@gmail.com"
             )
         }
     }
